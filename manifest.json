@@ -1,11 +1,12 @@
 {
+  "id": "/dental-clinic-nayia/",
   "name": "คลินิกทันตกรรม ศพส.ทต.นาเยีย",
   "short_name": "ทันตกรรมนาเยีย",
   "description": "ระบบคลินิกทันตกรรม ศูนย์บริการทางการแพทย์และสาธารณสุขเทศบาลตำบลนาเยีย",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#ffffff",
+  "background_color": "#1FB2C2",
   "theme_color": "#1FB2C2",
   "orientation": "portrait",
   "icons": [
