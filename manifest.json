@@ -1,0 +1,25 @@
+{
+  "name": "คลินิกทันตกรรม ศพส.ทต.นาเยีย",
+  "short_name": "ทันตกรรมนาเยีย",
+  "description": "ระบบคลินิกทันตกรรม ศูนย์บริการทางการแพทย์และสาธารณสุขเทศบาลตำบลนาเยีย",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1FB2C2",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/d/1t-jKF0hi4jI5HvqC4fJPKLbs9CTPEqJm",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/d/1t-jKF0hi4jI5HvqC4fJPKLbs9CTPEqJm",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
