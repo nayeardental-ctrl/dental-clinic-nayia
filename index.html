@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#1FB2C2" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="ทันตกรรมนาเยีย" />
+  <title>คลินิกทันตกรรม ศพส.ทต.นาเยีย</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/d/1t-jKF0hi4jI5HvqC4fJPKLbs9CTPEqJm" />
+  <link rel="apple-touch-icon" href="https://lh3.googleusercontent.com/d/1t-jKF0hi4jI5HvqC4fJPKLbs9CTPEqJm" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #1FB2C2;
+    }
+
+    .app-frame-wrap {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      background: #ffffff;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+      background: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <div class="app-frame-wrap">
+    <iframe
+      id="clinicFrame"
+      src=""
+      allow="camera; microphone; clipboard-read; clipboard-write; fullscreen"
+      referrerpolicy="no-referrer-when-downgrade"
+    ></iframe>
+  </div>
+
+  <script>
+    const CLINIC_WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbyls4OfTM-d9ntfEwwKukiY8uzAujl0fy8iqL0dbnr6k8X16FEC83ggM3_HbDDDpXUs/exec';
+
+    const frameEl = document.getElementById('clinicFrame');
+    if (frameEl && CLINIC_WEBAPP_URL) {
+      frameEl.src = CLINIC_WEBAPP_URL;
+    }
+
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('./sw.js').catch(function (err) {
+          console.warn('Service Worker registration failed:', err);
+        });
+      });
+    }
+  </script>
+</body>
+</html>
