@@ -1,4 +1,4 @@
-const CACHE_NAME = 'clinic-dental-nayia-v3';
+const CACHE_NAME = 'clinic-dental-nayia-v4';
 const STATIC_ASSETS = [
   './',
   './index.html',
